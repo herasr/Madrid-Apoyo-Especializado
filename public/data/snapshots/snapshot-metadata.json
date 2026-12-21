@@ -1,12 +1,12 @@
 {
-  "ingestion_id": "ING_1797273649169",
-  "timestamp": "2026-12-14T18:40:45.861Z",
-  "previous_timestamp": "2026-12-07T12:48:26.640Z",
+  "ingestion_id": "ING_1797847870246",
+  "timestamp": "2026-12-21T10:11:06.413Z",
+  "previous_timestamp": "2026-12-14T18:40:45.861Z",
   "source_url": "https://datos.madrid.es/dataset/212774-0-atencion-social/resource/212774-0-atencion-social-csv/download/212774-0-atencion-social-csv.csv",
-  "sha256_hash": "0231e72865a76a3b2848869aabb3c2bb500faf1dc96996b3127fe1da7cd2b42e",
-  "file_size_bytes": 833371,
+  "sha256_hash": "ffa46dadb4874c537f8869fd66031f4ceabee3d368365a02fdaca8a32aad2a33",
+  "file_size_bytes": 833482,
   "extracted_records_count": 613,
-  "total_combined_records": 5491,
+  "total_combined_records": 5485,
   "status": "SUCCESS",
   "verification_notes": "Descarga directa e íntegra (sin re-codificación) de 3 registros oficiales abiertos: Ayuntamiento de Madrid y Comunidad de Madrid (Centros y Servicios). Firma SHA-256 verificada byte a byte en disco.",
   "sources": [
@@ -16,8 +16,8 @@
       "source_url": "https://datos.madrid.es/dataset/212774-0-atencion-social/resource/212774-0-atencion-social-csv/download/212774-0-atencion-social-csv.csv",
       "file": "snapshot-latest.csv",
       "encoding": "latin1",
-      "sha256_hash": "0231e72865a76a3b2848869aabb3c2bb500faf1dc96996b3127fe1da7cd2b42e",
-      "file_size_bytes": 833371,
+      "sha256_hash": "ffa46dadb4874c537f8869fd66031f4ceabee3d368365a02fdaca8a32aad2a33",
+      "file_size_bytes": 833482,
       "extracted_records_count": 613,
       "status": "SUCCESS"
     },
@@ -27,9 +27,9 @@
       "source_url": "https://datos.comunidad.madrid/dataset/b8cdb7f7-3185-4938-800a-fefda72333f5/resource/0d815439-396e-4975-983e-5bb421f617a0/download/atencion_social_registro_centros.csv",
       "file": "cam-centros-latest.csv",
       "encoding": "utf-8",
-      "sha256_hash": "a35e67868b7ec762446854b3b1ee93d5922b22f81cd97f19addd2c7314dfdd1c",
-      "file_size_bytes": 1053002,
-      "extracted_records_count": 2630,
+      "sha256_hash": "fec682e37f980867c41880db39d0edeee49fb036651a7a0408b25e29759a3ce0",
+      "file_size_bytes": 1047860,
+      "extracted_records_count": 2615,
       "status": "SUCCESS"
     },
     {
@@ -38,9 +38,9 @@
       "source_url": "https://datos.comunidad.madrid/dataset/95c75a5f-40ea-4af7-8b62-860918224c02/resource/1feb4b85-58da-4178-9391-f8821629ed7e/download/atencion_social_registro_servicios.csv",
       "file": "cam-servicios-latest.csv",
       "encoding": "utf-8",
-      "sha256_hash": "bc1977c2d8047b99b0911b0796b4bd123f40c66eca7dd533a35bf329b80d6da3",
-      "file_size_bytes": 901589,
-      "extracted_records_count": 2248,
+      "sha256_hash": "c158ae1546fed148ad14e1b3513ee0806cec69958c08ce39fad53a70b3d4d15d",
+      "file_size_bytes": 905318,
+      "extracted_records_count": 2257,
       "status": "SUCCESS"
     }
   ]
